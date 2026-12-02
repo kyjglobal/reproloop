@@ -1,3 +1,5 @@
+<img src="./docs/assets/reproloop-logo.svg" width="84" alt="ReproLoop 로고">
+
 # ReproLoop
 
 **Discord에서 받은 게임 버그 제보를 재현·수정하고, 어떤 빌드에서 고쳤는지 제보자에게 알려주는 플레이테스트 도구입니다.**
